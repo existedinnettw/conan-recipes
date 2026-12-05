@@ -1,0 +1,28 @@
+--- a/include/lv/libs/svg.hpp
++++ b/include/lv/libs/svg.hpp
+@@ -13,6 +13,8 @@
+ 
+ #include <lvgl.h>
+ #include <cstring>
++
++#include "../core/version.hpp"
+ 
+ #if LV_USE_SVG
+ 
+@@ -71,6 +73,7 @@
+     [[nodiscard]] explicit operator bool() const noexcept { return m_node != nullptr; }
+ };
+ 
++#if !LV_VERSION_AT_LEAST(9, 6, 0)
+ /**
+  * @brief RAII wrapper for a compiled SVG render object
+  *
+@@ -144,6 +147,8 @@
+     lv_svg_render_init(hal);
+ }
+ 
++#endif
++
+ /// Draw an SVG document directly to a layer (convenience, parses + renders)
+ inline void draw(lv_layer_t* layer, const Node& doc) noexcept {
+     lv_draw_svg(layer, doc.get());
