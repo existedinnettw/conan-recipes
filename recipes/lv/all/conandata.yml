@@ -1,0 +1,9 @@
+sources:
+  "0.1.0-dev.20260421":
+    url: "https://github.com/aptumfr/lv/archive/e6b0adbd33b63d617334dc536245e5fe42c2518e.tar.gz"
+    sha256: "bbef25c6b29d62ea7d5b7c45502017eb7084b74c55048e8546f53169dae1270b"
+patches:
+  "0.1.0-dev.20260421":
+    - patch_file: "patches/0001-guard-removed-svg-render-api.patch"
+      patch_description: "Guard the compiled SVG render API removed in LVGL 9.6"
+      patch_type: "compatibility"
