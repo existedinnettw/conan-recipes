@@ -3,6 +3,10 @@ sources:
   # GD32F527 USBFS / PLLSAI / TRNG support silensol needs; its west manifest
   # takes hal_gigadevice from GD32-MCU-IOT.
   # (20261202: the USBFS driver does not work on hardware)
+  # (20270101: loses USB network packets, stops answering after a while)
+  "4.4.99-gd32.20270102":
+    url: "https://github.com/existedinnettw/zephyr"
+    revision: "v4.4.99-gd32.20270102"
   "4.4.99-gd32.20270101":
     url: "https://github.com/existedinnettw/zephyr"
     revision: "v4.4.99-gd32.20270101"
