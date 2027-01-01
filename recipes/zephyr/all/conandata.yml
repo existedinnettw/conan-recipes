@@ -2,6 +2,10 @@ sources:
   # GD32 downstream (GD32-MCU-IOT/gd32_zephyr main, 2026-11-30) plus the
   # GD32F527 USBFS / PLLSAI / TRNG support silensol needs; its west manifest
   # takes hal_gigadevice from GD32-MCU-IOT.
+  # (20261202: the USBFS driver does not work on hardware)
+  "4.4.99-gd32.20270101":
+    url: "https://github.com/existedinnettw/zephyr"
+    revision: "v4.4.99-gd32.20270101"
   "4.4.99-gd32.20261202":
     url: "https://github.com/existedinnettw/zephyr"
     revision: "v4.4.99-gd32.20261202"
